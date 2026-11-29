@@ -11,10 +11,10 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 bg-white"></div>
-              <h3 className="text-xl font-bold">DEVBLY</h3>
+              <h3 className="text-xl font-bold">Badri Digital Solutions</h3>
             </div>
             <p className="text-gray-400 text-sm">
-              © 2025 Badri Digital Solutions. All Rights Reserved.
+              © 2027 Badri Digital Solutions. All Rights Reserved.
             </p>
           </div>
 
@@ -123,7 +123,7 @@ export default function Footer() {
 //         </div>
 
 //         <div className="mt-8 pt-6 border-t border-gray-800 text-center text-gray-400">
-//           <p>© 2025 Badri Digital Solutions. All Rights Reserved.</p>
+//           <p>© 2027 Badri Digital Solutions. All Rights Reserved.</p>
 //         </div>
 //       </div>
 //     </footer>
@@ -150,11 +150,11 @@ export default function Footer() {
 //         <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-800 pt-8 mb-8">
 //           <div className="flex items-center gap-2 mb-4 md:mb-0">
 //             <div className="w-6 h-6 bg-white"></div>
-//             <span className="font-bold text-lg">DEVBLY</span>
+//             <span className="font-bold text-lg">Badri Digital Solutions</span>
 //           </div>
 
 //           <p className="text-gray-500 text-sm">
-//             © 2025 Devbly. All Rights Reserved.
+//             © 2027 Badri Digital Solutions. All Rights Reserved.
 //           </p>
 //         </div>
 

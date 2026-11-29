@@ -9,7 +9,7 @@ export default function AboutCompany() {
               About the company
             </h2>
             <p className="text-gray-300 leading-relaxed text-base">
-              Devbly is an IT company that operates in the fields of web and mobile development. For over 15 years, we have worked with a wide range of companies being a great alternative to the in-house development department. Our vision is to have a marketplace where every business has equal opportunities to grow through our services and products. And, we all share the same mission - to have our loyal clients happy and satisfied with their fully-functioning products.
+              Badri Digital Solutions is an IT company that operates in the fields of web and mobile development. For over 15 years, we have worked with a wide range of companies being a great alternative to the in-house development department. Our vision is to have a marketplace where every business has equal opportunities to grow through our services and products. And, we all share the same mission - to have our loyal clients happy and satisfied with their fully-functioning products.
             </p>
           </div>
 
@@ -18,7 +18,7 @@ export default function AboutCompany() {
             {/* Stat 1: Projects */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                450
+                20+
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Projects
@@ -28,7 +28,7 @@ export default function AboutCompany() {
             {/* Stat 2: Employers */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                94
+                10+
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Employers
@@ -38,7 +38,7 @@ export default function AboutCompany() {
             {/* Stat 3: Clients */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                320
+                15+
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Clients
@@ -48,7 +48,7 @@ export default function AboutCompany() {
             {/* Stat 4: Offices */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                6
+                2
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Offices
