@@ -106,7 +106,7 @@ export default function CareersPage() {
           <div className="text-center mb-16">
             <h2 className="text-white text-4xl md:text-5xl font-bold mb-4">Hiring now</h2>
             <p className="text-gray-300 text-lg md:text-xl">
-              If you are one of them, send your CV to hr@devbly.com.
+              If you are one of them, send your CV to hr@Badri Digital Solutions.com.
             </p>
           </div>
 
@@ -356,7 +356,7 @@ export default function CareersPage() {
 //           <div className="text-center mb-16">
 //             <h2 className="text-white text-4xl md:text-5xl font-bold mb-4">Hiring now</h2>
 //             <p className="text-gray-300 text-lg md:text-xl">
-//               If you are one of them, send your CV to hr@devbly.com.
+//               If you are one of them, send your CV to hr@Badri Digital Solutions.com.
 //             </p>
 //           </div>
 
@@ -618,7 +618,7 @@ export default function CareersPage() {
 //           <div className="text-center mb-16">
 //             <h2 className="text-white text-4xl md:text-5xl font-bold mb-4">Hiring now</h2>
 //             <p className="text-gray-300 text-lg md:text-xl">
-//               If you are one of them, send your CV to hr@devbly.com.
+//               If you are one of them, send your CV to hr@Badri Digital Solutions.com.
 //             </p>
 //           </div>
 

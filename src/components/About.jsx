@@ -14,7 +14,7 @@ export default function About() {
           <div>
             <h2 className="text-4xl font-bold mb-6">About the company</h2>
             <p className="text-gray-400 leading-relaxed text-lg">
-              Devbly is an IT company that operates in the fields of web and mobile
+              Badri Digital Solutions is an IT company that operates in the fields of web and mobile
               development. For over 15 years, we have worked with a wide range of
               companies being a great alternative to the in-house development
               department. Our vision is to have a marketplace where every business

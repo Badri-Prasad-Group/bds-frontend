@@ -6,7 +6,7 @@ export default function Testimonials() {
   const testimonials = [
     {
       name: "Robert Phillman",
-      text: "Very skilled developers, great communication, excellent results. We already plan to work with them on another product anytime soon. Thanks a lot, Devbly team!",
+      text: "Very skilled developers, great communication, excellent results. We already plan to work with them on another product anytime soon. Thanks a lot, Badri Digital Solutions team!",
     },
     {
       name: "Julianna Rand",

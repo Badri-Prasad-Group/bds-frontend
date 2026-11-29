@@ -167,7 +167,7 @@ export default function ContactPage() {
                 
 //                 <div>
 //                   <h3 className="text-gray-400 text-sm mb-2">Email</h3>
-//                   <p className="text-xl">contact@devbly.com</p>
+//                   <p className="text-xl">contact@Badri Digital Solutions.com</p>
 //                 </div>
 //               </div>
 
