@@ -18,7 +18,7 @@ export default function AboutCompany() {
             {/* Stat 1: Projects */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                450
+                20+
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Projects
@@ -28,7 +28,7 @@ export default function AboutCompany() {
             {/* Stat 2: Employers */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                94
+                10+
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Employers
@@ -38,7 +38,7 @@ export default function AboutCompany() {
             {/* Stat 3: Clients */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                320
+                15+
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Clients
@@ -48,7 +48,7 @@ export default function AboutCompany() {
             {/* Stat 4: Offices */}
             <div className="text-center">
               <div className="text-5xl md:text-6xl font-bold text-gray-500 mb-2">
-                6
+                2
               </div>
               <div className="text-sm md:text-base text-white font-medium">
                 Offices

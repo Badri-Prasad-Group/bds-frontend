@@ -23,7 +23,7 @@ export default function AboutUs() {
           <div className="grid grid-cols-2 gap-x-16 gap-y-12">
             <div className="text-center">
               <div className="text-6xl md:text-7xl font-bold text-gray-600 mb-3">
-                450
+                20
               </div>
               <div className="text-lg md:text-xl text-white font-medium">
                 Projects
@@ -32,7 +32,7 @@ export default function AboutUs() {
 
             <div className="text-center">
               <div className="text-6xl md:text-7xl font-bold text-gray-600 mb-3">
-                94
+                15
               </div>
               <div className="text-lg md:text-xl text-white font-medium">
                 Employers
@@ -41,7 +41,7 @@ export default function AboutUs() {
 
             <div className="text-center">
               <div className="text-6xl md:text-7xl font-bold text-gray-600 mb-3">
-                320
+                18
               </div>
               <div className="text-lg md:text-xl text-white font-medium">
                 Clients
@@ -50,7 +50,7 @@ export default function AboutUs() {
 
             <div className="text-center">
               <div className="text-6xl md:text-7xl font-bold text-gray-600 mb-3">
-                6
+                2
               </div>
               <div className="text-lg md:text-xl text-white font-medium">
                 Offices
@@ -61,14 +61,14 @@ export default function AboutUs() {
       </div>
 
       {/* Company Logos */}
-      <div className="max-w-7xl mx-auto px-6 pt-12 border-t border-gray-800">
+      {/* <div className="max-w-7xl mx-auto px-6 pt-12 border-t border-gray-800">
         <div className="flex justify-center items-center gap-16 md:gap-20 flex-wrap opacity-60">
           <div className="text-white text-2xl md:text-3xl font-bold">Slotera</div>
           <div className="text-white text-2xl md:text-3xl font-bold">DEGO</div>
           <div className="text-white text-2xl md:text-3xl font-bold">HOLIAS</div>
           <div className="text-white text-2xl md:text-3xl font-bold">Tecka</div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

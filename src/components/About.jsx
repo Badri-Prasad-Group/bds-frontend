@@ -1,9 +1,9 @@
 export default function About() {
   const stats = [
-    { number: "450", label: "Projects" },
-    { number: "94", label: "Employees" },
-    { number: "320", label: "Clients" },
-    { number: "6", label: "Offices" },
+    { number: "10", label: "Projects" },
+    { number: "17", label: "Employees" },
+    { number: "12", label: "Clients" },
+    { number: "2", label: "Offices" },
   ];
 
   return (

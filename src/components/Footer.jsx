@@ -14,7 +14,7 @@ export default function Footer() {
               <h3 className="text-xl font-bold">Badri Digital Solutions</h3>
             </div>
             <p className="text-gray-400 text-sm">
-              © 2025 Badri Digital Solutions. All Rights Reserved.
+              © 2027 Badri Digital Solutions. All Rights Reserved.
             </p>
           </div>
 
@@ -123,7 +123,7 @@ export default function Footer() {
 //         </div>
 
 //         <div className="mt-8 pt-6 border-t border-gray-800 text-center text-gray-400">
-//           <p>© 2025 Badri Digital Solutions. All Rights Reserved.</p>
+//           <p>© 2027 Badri Digital Solutions. All Rights Reserved.</p>
 //         </div>
 //       </div>
 //     </footer>
@@ -154,7 +154,7 @@ export default function Footer() {
 //           </div>
 
 //           <p className="text-gray-500 text-sm">
-//             © 2025 Badri Digital Solutions. All Rights Reserved.
+//             © 2027 Badri Digital Solutions. All Rights Reserved.
 //           </p>
 //         </div>
 

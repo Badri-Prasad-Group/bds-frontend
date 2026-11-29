@@ -5,11 +5,15 @@ export default function Testimonials() {
 
   const testimonials = [
     {
-      name: "Robert Phillman",
-      text: "Very skilled developers, great communication, excellent results. We already plan to work with them on another product anytime soon. Thanks a lot, Badri Digital Solutions team!",
+      name: "Abhishek Negi",
+      text: "Very satisfied with the service the company provided. I couldn't expect anything better. The team worked just great and even exceeded our expectations.",
     },
     {
-      name: "Julianna Rand",
+      name: "Rohit R.",
+      text: "Very satisfied with the service the company provided. I couldn't expect anything better. The team worked just great and even exceeded our expectations.",
+    },
+     {
+      name: "Tusar Tomar",
       text: "Very satisfied with the service the company provided. I couldn't expect anything better. The team worked just great and even exceeded our expectations.",
     },
   ];

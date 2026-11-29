@@ -1,22 +1,22 @@
 export default function Stats() {
   const stats = [
     {
-      number: "450",
+      number: "20+",
       label: "Completed Projects",
       icon: "📊"
     },
     {
-      number: "94",
+      number: "10+",
       label: "Team Members",
       icon: "👥"
     },
     {
-      number: "98%",
+      number: "96%",
       label: "Client Satisfaction",
       icon: "⭐"
     },
     {
-      number: "15+",
+      number: "3+",
       label: "Years Experience",
       icon: "🏆"
     }
